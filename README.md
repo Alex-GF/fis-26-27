@@ -4,7 +4,7 @@
 
 1. [🧭 ¿Por qué existe este repositorio?](#-por-qu%C3%A9-existe-este-repositorio)
     
-2. [🎯 Competencias que adquirirás](#-competencias-que-adquir%C3%A1s)
+2. [🎯 Competencias que adquirirás](#competencias)
     
 3. [🚀 ¿Dónde está la dificultad?](#-d%C3%B3nde-est%C3%A1-la-dificultad)
     
@@ -12,13 +12,13 @@
     
     - [🧩 1. Modelar el pricing como artefacto ejecutable](#-1-modelar-el-pricing-como-artefacto-ejecutable)
         
-    - [🏗️ 2. Diseñar una arquitectura que haga cumplir el iPricing en tiempo real](#%25EF%25B8%258F-2-dise%C3%B1ar-una-arquitectura-que-haga-cumplir-el-ipricing-en-tiempo-real)
+    - [🏗️ 2. Diseñar una arquitectura que haga cumplir el iPricing en tiempo real](#arquitectura-ipricing)
         
 5. [✅ Criterios de éxito del alumno](#-criterios-de-%C3%A9xito-del-alumno)
     
 6. [🧭 ¿Qué solución proponemos?](#-qué-solución-proponemos)
 
-7. [⚖️ Aviso legal](#-aviso-legal)
+7. [⚖️ Aviso legal](#aviso-legal)
 
 
 ## 🧭 ¿Por qué existe este repositorio?
@@ -44,6 +44,8 @@ Este repositorio ha sido creado para enseñarte, como futuro ingeniero/a, a **tr
 
 A esta nueva forma de construir software la llamamos: **Pricing-Driven Self-Adaptation**.
 
+
+<a name="competencias"></a>
 
 ## 🎯 Competencias que adquirirás
 
@@ -93,6 +95,8 @@ Este artefacto se denomina **iPricing** (_intelligent pricing_) y permite que la
 - ...
 
 
+<a name="arquitectura-ipricing"></a>
+
 ### 🏗️ 2. Diseñar una arquitectura que haga cumplir el iPricing en tiempo real
 
 Una vez tenemos el iPricing, hay que diseñar una arquitectura que permita a la CNA adaptarse dinámicamente a lo que este modelo define. Esta solución debe resolver cuatro desafíos esenciales:
@@ -138,16 +142,20 @@ Cuando el proveedor actualiza el pricing (por ejemplo, añade un nuevo add-on o 
 
 ## ✅ Criterios de éxito del alumno
 
-Para superar este módulo en la asignatura, tu proyecto deberá ser capaz de dar soporte a las siguientes historias de usuario (bien haciendo uso del ecosistema que ponemos a tu disposición, o a través de tu propia solución):
+El enunciado de este año (*Proyecto-2027.pdf*, pp. 2–4) establece los siguientes requisitos para el pricing y la autoadaptación:
 
-- **Como** usuario **quiero** seleccionar cualquier subscripción válida disponible en el plan de precios **para** usar la configuración que mejor satisface mis necesidades y se alinea con mi presupuesto.
-- **Como** stackeholder de la CNA **quiero** modificar el pricing y que los cambios se apliquen automáticamente **para** mejorar la flexibilidad y capacidad de adaptación de la CNA.
+| Nivel | Requisitos |
+| --- | --- |
+| **Hasta 5 puntos** | Diseñad un *customer agreement* para la aplicación en su conjunto. Especificad en **SPHERE** un pricing con **al menos tres planes de precios** que consideren características **funcionales y extrafuncionales**. |
+| **Hasta 7 puntos** | La aplicación básica debe permitir que el usuario **se suscriba a un plan** y adaptar automáticamente su funcionalidad al plan seleccionado utilizando **SPACE**. |
+| **Aplicación avanzada** | **Incluir add-ons** en el pricing e **incluir límites de uso** en el pricing son dos características avanzadas que podéis elegir por separado. En ambos casos, la aplicación debe mantener la autoadaptación. |
+
+La actualización del pricing sin redespliegue que se explica en la fase 5 es una práctica adicional.
 
 
 ## 🧭 ¿Qué solución proponemos?
 
-Como comentamos en la sección anterior, **no es obligatorio** utilizar la aproximación que estamos desarrollando en una de las líneas de investigación del grupo para superar la asignatura.  
-Sin embargo, creemos que incorporar nuestra tecnología puede facilitaros el proceso de implementación de las historias de usuario relacionadas con la autoadaptación y aportaros una ventaja significativa (dashboards, control de versiones para el plan de precios, etc).
+Como comentamos en la sección anterior, este año **es obligatorio utilizar SPACE** para cumplir el requisito de autoadaptación de la aplicación básica. Los pasos de esta sección os guiarán en su integración.
 
 El propósito de esta sección es mostraros **el proceso de precioficación**, es decir, cómo aplicar el paradigma **pricing-driven DevOps** (desarrollo y operación dirigidos por planes de precios) dentro de vuestros proyectos. 
 
@@ -502,6 +510,8 @@ A partir de ahí, el sistema se **autoadaptará automáticamente** para reflej
 
 Este proceso no solo os ayudará a cumplir con los requisitos de la asignatura, sino que también os permitirá **experimentar con un enfoque moderno y realista** del desarrollo de software como servicio.  
 Al finalizar, habréis aprendido a **diseñar, implementar y mantener** planes de precios inteligentes que guían la evolución de vuestras propias aplicaciones.
+
+<a name="aviso-legal"></a>
 
 ## ⚖️ Aviso legal
 
